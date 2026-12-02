@@ -9,7 +9,7 @@
 <body>
 <main>
 <nav class="top"><b>SHUV</b><a href="https://shuv.cloud/docs">API docs</a><a href="https://shuv.cloud/terms">Terms</a><a href="https://shuv.cloud/privacy">Privacy</a><a href="https://shuv.cloud/delete">Delete your account</a></nav>
-<div class="eyebrow">Shuv (app.shuv.android) by 13bfc3s · Last updated November 20, 2026</div>
+<div class="eyebrow">Shuv (app.shuv.android) by 13bfc3s · Last updated December 2, 2026</div>
 <h1>Delete your Shuv account</h1>
 <p>You can delete your Shuv account and the data associated with it at any time. Deleting is permanent.</p>
 
@@ -17,7 +17,7 @@
 <h3>Option 1: delete it yourself (immediate)</h3>
 <ol>
   <li>In the Shuv app, open <strong>Settings</strong> (long-press the pager screen or tap SETUP) → <strong>Privacy &amp; account</strong> → <strong>Delete account and associated data</strong>. Or go straight to the portal: <a href="https://shuv.cloud/app?tab=data">https://shuv.cloud/app?tab=data</a>.</li>
-  <li>Sign in with the Google account you use in Shuv.</li>
+  <li>Sign in with the Google (or Apple) account you use in Shuv.</li>
   <li>On the <strong>DATA</strong> tab, under <strong>Delete account</strong>, type your email and tap <strong>Delete my account</strong>. You may be asked to sign in again to confirm.</li>
 </ol>
 <p>Deletion happens straight away, and the page confirms when it is done. Then uninstall the app, or clear its storage, to remove the copy of your history on your phone.</p>
@@ -27,16 +27,17 @@
 <h2>What is deleted</h2>
 <ul>
   <li>Your Shuv account, email address, plan, usage counts, credit balance and any support notes.</li>
-  <li>All Shuvs and replies, delivery records, API keys and connected phones (including push tokens and encryption public keys).</li>
+  <li>All Shuvs and replies, delivery records, API keys and connected phones (including push tokens, encryption public keys and approval public keys), your passkeys and approval settings.</li>
   <li>Your security log and stored IP addresses, your invitation and any waitlist entry.</li>
   <li>Your Shuv sign-in record in Firebase Authentication (email, name, profile-photo link and Google account link). This doesn’t affect your Google account itself.</li>
   <li>Your Stripe customer record. Any subscription is cancelled immediately, and unused credits are lost.</li>
+  <li>Your Google Play purchase records at Shuv. A Google Play subscription is set not to renew; uninstalling the app alone doesn’t cancel it.</li>
 </ul>
 
 <h2>What is kept, and for how long</h2>
 <ul>
   <li><strong>Backups:</strong> your data disappears from our database backups within 30 days, as older backups are replaced.</li>
-  <li><strong>Purchases:</strong> Stripe, as merchant of record, keeps records of completed purchases for as long as tax and financial laws require.</li>
+  <li><strong>Purchases:</strong> Stripe and Google Play keep records of completed purchases for as long as tax and financial laws require.</li>
   <li><strong>Abuse blocks:</strong> if your email, network or a phone was blocked for abuse, the block is kept while it lasts and removed within 90 days after it ends.</li>
   <li><strong>Deletion records:</strong> our operator log keeps a line saying an account was deleted (its random ID and the date, no email or content). If you asked by email, we keep the request (your email address and dates) for one year to show it was fulfilled.</li>
   <li><strong>Request logs</strong> without personal data are kept by our hosting provider for up to 7 days.</li>
@@ -46,6 +47,7 @@
 <ul>
   <li><strong>API keys:</strong> revoke them in the app (KEYS) or the portal.</li>
   <li><strong>Phones:</strong> disconnect them in the portal (PHONES), or sign out in the app.</li>
+  <li><strong>Approval keys and passkeys:</strong> turn off fingerprint/PIN approvals in the app (Settings → Security), which deletes the phone’s key here and on the phone, and remove passkeys in the portal (APPROVALS).</li>
   <li><strong>History on your phone:</strong> Settings → “Clear history on this phone”. This removes only the phone’s copy; it does not delete your account.</li>
   <li>For anything else, email us and we will delete it within 30 days.</li>
 </ul>
